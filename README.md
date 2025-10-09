@@ -18,15 +18,6 @@ A console-based system for managing student enrollment, activation status, on-ca
 
 ---
 
-## 📂 Repository Structure
-student-course-management-system/
-├─ src/ # Java source files
-├─ data/ # (optional) saved data files
-├─ docs/ # (optional) reports/screenshots
-├─ README.md # project overview
-
----
-
 ## 🚀 Getting Started
 1. Clone this repository:  
    ```bash
